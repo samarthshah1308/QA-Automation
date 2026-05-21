@@ -1,0 +1,94 @@
+# ══════════════════════════════════════════════════════════════════════════════
+# .gitignore — QI Playwright Automation Framework
+# ══════════════════════════════════════════════════════════════════════════════
+
+
+# ── Credentials & Environment ─────────────────────────────────────────────────
+# Never commit real credentials. Only .env.example is tracked.
+.env
+.env.local
+.env.*.local
+
+
+# ── Node ──────────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+
+# ── Playwright Generated Output ───────────────────────────────────────────────
+# Raw test result blobs (Playwright's internal format)
+test-results/
+
+# Default Playwright HTML report folder (framework uses reports/ instead)
+playwright-report/
+
+# Playwright cache & binary downloads
+.playwright/
+
+
+# ── Framework Reports ─────────────────────────────────────────────────────────
+# All generated run folders inside reports/ are ignored.
+# Only reports/.gitkeep (the empty-folder stub) is tracked.
+reports/*/
+
+# Runtime state file — regenerated on every run, causes merge conflicts in teams
+reports/.state.json
+
+
+# ── Screenshots ───────────────────────────────────────────────────────────────
+# All captured PNGs are ignored. Only the stub file is tracked.
+screenshots/*.png
+screenshots/**/*.png
+
+
+# ── Videos ───────────────────────────────────────────────────────────────────
+videos/
+*.webm
+
+
+# ── Trace Files ───────────────────────────────────────────────────────────────
+# Playwright trace zip files generated on retry
+trace/
+*.zip
+
+
+# ── OS Artifacts ──────────────────────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+
+# ── Editor & IDE ──────────────────────────────────────────────────────────────
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# JetBrains (WebStorm, IntelliJ)
+.idea/
+*.iml
+
+# Vim / Emacs swap files
+*.swp
+*.swo
+*.bak
+
+
+# ── Temporary & Debug Files ───────────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+debug/

@@ -1,0 +1,33 @@
+{
+  "name": "playwright-js-framework",
+  "version": "1.0.0",
+  "description": "Playwright + JavaScript test automation framework for https://www.saucedemo.com/",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test":              "node scripts/run-tests.js",
+    "test:login":        "node scripts/run-tests.js tests/login.spec.js",
+    "test:inventory":    "node scripts/run-tests.js tests/inventory.spec.js",
+    "test:product":      "node scripts/run-tests.js tests/productDetail.spec.js",
+    "test:cart":         "node scripts/run-tests.js tests/cart.spec.js",
+    "test:checkout":     "node scripts/run-tests.js tests/checkout.spec.js",
+    "test:smoke":        "node scripts/run-tests.js --grep @smoke",
+    "test:regression":   "node scripts/run-tests.js --grep @regression",
+    "test:chromium":     "cross-env BROWSER=chromium node scripts/run-tests.js",
+    "test:firefox":      "cross-env BROWSER=firefox node scripts/run-tests.js",
+    "test:webkit":       "cross-env BROWSER=webkit node scripts/run-tests.js",
+    "test:headed":       "cross-env HEADLESS=false node scripts/run-tests.js",
+    "test:parallel":     "node scripts/run-tests.js --workers=4",
+    "test:debug":        "cross-env HEADLESS=false SLOW_MO=500 node scripts/run-tests.js",
+    "report:html":       "node scripts/serve-reports.js",
+    "install:browsers":  "playwright install",
+    "lint":              "eslint . --ext .js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "eslint": "^8.57.0"
+  }
+}

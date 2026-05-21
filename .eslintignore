@@ -1,0 +1,7 @@
+# Codex + V: lint framework source only; Playwright/Allure outputs are generated files.
+node_modules/
+reports/
+test-results/
+playwright-report/
+
+screenshots/
